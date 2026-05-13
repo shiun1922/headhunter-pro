@@ -1,0 +1,19 @@
+{
+  "name": "headhunter-pro",
+  "version": "1.0.0",
+  "description": "Headhunter Pro — 履歷篩選工具（Gemini 2.0 Flash + Vercel 後端中轉）",
+  "scripts": {
+    "dev": "vercel dev",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.2.0",
+    "vite": "^5.0.0",
+    "vercel": "^33.0.0"
+  }
+}
